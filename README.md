@@ -1,25 +1,44 @@
-Countdown Timer App
+# Deploy Static Website to GitHub Pages
 
-📌 Overview
+Follow these steps to deploy a static website using GitHub Actions.
 
-The Countdown Timer App is a simple web-based application that allows users to set a timer and count down to zero. It provides an intuitive interface to input the desired time and start the countdown.
+### Step 1: Create GitHub Actions Workflow
 
-🎯 Features
+Create a file:
 
-Set a countdown timer in hours, minutes, and seconds.
+`.github/workflows/deploy.yml`
 
-Start, pause, and reset the timer.
+Add the GitHub Pages deployment workflow.
 
-Display the remaining time dynamically.
+### Step 2: Configure GitHub Pages
 
-Play an alert sound when the timer reaches zero.
+1. Open your GitHub repository.
+2. Go to **Settings**.
+3. Select **Pages** from the sidebar.
+4. Under **Build and deployment**:
+   - **Source:** Select `GitHub Actions`.
 
-Responsive design for mobile and desktop use.
+### Step 3: Push Your Code
 
-🛠️ Technologies Used
+Push your website code and workflow file to the `main` branch.
 
-HTML – Structure of the app
+```bash
+git add .
+git commit -m "Deploy static website"
+git push origin main
+```
 
-CSS – Styling and layout
+### Step 4: Check Deployment
 
-JavaScript – Timer functionality and DOM manipulation
+1. Go to the **Actions** tab.
+2. Open the `Deploy Static-Application` workflow.
+3. Wait for the deployment to complete successfully.
+4. Go to **Settings → Pages** to find your website URL.
+
+### Important
+
+- Keep `index.html` in the deployment folder.
+- The workflow runs automatically on every push to `main`.
+- You can also deploy manually using **Actions → Run workflow**.
+
+**Your static website is now live on GitHub Pages!**

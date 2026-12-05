@@ -1,47 +1,200 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Countdown Timer</title>
-    <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
+    <meta name="theme-color" content="#090b0e" />
+    <meta
+      name="description"
+      content="Rent the Royal Enfield Hunter 350 with RideRent."
+    />
+    <title>RideRent | Royal Enfield Hunter 350</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="container">
-      <!-- timer heading
-        day/min/hr/sec block
-        progress heading
-        progress bar -->
-      <h1>Countdown Timer</h1>
-
-      <div id="countdown">
-        <div>
-          <span id="days">00</span>
-          days
+    <header class="header" id="home">
+      <a class="brand" href="#home"
+        ><span class="brand-mark">RR</span
+        ><span
+          ><strong>RideRent</strong><small>RENT · RIDE · REPEAT</small></span
+        ></a
+      >
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="nav" id="navLinks">
+        <a class="active" href="#home">Home</a><a href="#bike">Our Bike</a
+        ><a href="#why">Why RideRent</a><a href="#reviews">Reviews</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <a class="account-link" href="#booking">Book a ride <b>↗</b></a>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i> PREMIUM BIKE RENTAL</span>
+          <p class="pre-title">ROYAL ENFIELD</p>
+          <h1>Hunter <span>350</span></h1>
+          <h2>Tokyo Black. <em>Ride in style.</em></h2>
+          <p class="description">
+            Your next city escape starts here. Experience the unmistakable feel
+            of the Hunter 350 — smooth, confident and ready for the road.
+          </p>
+          <div class="specs">
+            <div><b>349.34 cc</b><small>Engine</small></div>
+            <div><b>5 Speed</b><small>Gearbox</small></div>
+            <div><b>City Ready</b><small>Easy handling</small></div>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="#booking"
+              >▦ &nbsp; Rent this bike <b>→</b></a
+            ><a class="explore" href="#bike"><span>▶</span> Explore the bike</a>
+          </div>
+          <p class="tagline">— &nbsp; MAKE EVERY RIDE COUNT</p>
         </div>
-
-        <div>
-          <span id="hours">00</span>
-          hrs
+        <div class="hero-visual">
+          <div class="visual-label">THE HUNTER <b>350</b></div>
+          <div class="hero-image">
+            <img
+              src="assets/hunter-350-cream-black.webp"
+              alt="Cream and black Royal Enfield Hunter 350"
+            />
+          </div>
+          <div class="image-caption">
+            <span>01 / 01</span><span>BUILT FOR THE CITY <b>✦</b></span>
+          </div>
         </div>
-        <div>
-          <span id="minutes">00</span>
-          mins
+      </section>
+
+      <section class="booking" id="booking">
+        <div class="booking-heading">
+          <div>
+            <span class="kicker">PLAN YOUR RIDE</span>
+            <h3>Book your <span>Hunter 350</span></h3>
+          </div>
+          <p>Choose your dates and pickup point to get started.</p>
         </div>
-        <div>
-          <span id="seconds">00</span>
-          secs
+        <form id="bookingForm" class="booking-form">
+          <label class="field"
+            ><span class="field-icon">🏍</span
+            ><span
+              ><small>SELECT BIKE</small
+              ><select>
+                <option>Royal Enfield Hunter 350</option>
+              </select></span
+            ></label
+          >
+          <label class="field"
+            ><span class="field-icon">▦</span
+            ><span
+              ><small>PICKUP DATE</small
+              ><input id="pickupDate" type="date" required /></span
+          ></label>
+          <label class="field"
+            ><span class="field-icon">▦</span
+            ><span
+              ><small>RETURN DATE</small
+              ><input id="returnDate" type="date" required /></span
+          ></label>
+          <label class="field"
+            ><span class="field-icon">⌖</span
+            ><span
+              ><small>PICKUP LOCATION</small
+              ><select id="locationSelect" required>
+                <option value="">Choose location</option>
+                <option>New Delhi</option>
+                <option>Gurugram</option>
+                <option>Noida</option>
+                <option>Ghaziabad</option>
+              </select></span
+            ></label
+          >
+          <button class="btn primary submit" type="submit">
+            Check availability <b>→</b>
+          </button>
+        </form>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </section>
+
+      <section class="features" id="why">
+        <div class="why-copy">
+          <span class="kicker">THE RIDER EXPERIENCE</span>
+          <h2>Why choose <span>RideRent?</span></h2>
+          <p class="muted">
+            More than a rental. It's your freedom to take the long way home.
+          </p>
+          <div class="benefits">
+            <div>
+              <i>♢</i><b>Well maintained</b><small>Rider-ready bikes</small>
+            </div>
+            <div>
+              <i>◉</i><b>Rider support</b><small>Here when you need us</small>
+            </div>
+            <div>
+              <i>₹</i><b>Clear pricing</b><small>No surprise charges</small>
+            </div>
+            <div>
+              <i>↯</i><b>Easy booking</b><small>Simple booking process</small>
+            </div>
+          </div>
+          <a class="outline" href="#contact">Know more <b>→</b></a>
         </div>
-      </div>
-
-      <h2>Progress:</h2>
-
-      <div class="progress-container">
-        <div id="progress-bar"></div>
-      </div>
-    </div>
-
+        <a class="bike-card" id="bike" href="#booking"
+          ><img
+            src="assets/hunter-350-cream-black.webp"
+            alt="Royal Enfield Hunter 350 motorcycle"
+          />
+          <div class="card-shade"></div>
+          <div class="card-copy">
+            <small>FEATURED RIDE</small>
+            <h3>Royal Enfield<br /><b>Hunter 350</b></h3>
+            <span>VIEW BIKE DETAILS ↗</span>
+          </div></a
+        >
+        <article class="review" id="reviews">
+          <div class="quote">“</div>
+          <p>
+            “The perfect bike for exploring the city. Comfortable, stylish and a
+            great ride. The booking experience was simple too!”
+          </p>
+          <div class="reviewer">
+            <span class="avatar">RR</span
+            ><span><b>Rider Review</b><small>Hunter 350 experience</small></span
+            ><strong>★★★★★</strong>
+          </div>
+        </article>
+      </section>
+      <section class="cta" id="contact">
+        <div>
+          <span class="kicker">YOUR NEXT RIDE IS WAITING</span>
+          <h2>Ready to hit the road?</h2>
+          <p>Pick your dates. Choose your route. We'll take it from there.</p>
+        </div>
+        <a class="btn primary" href="#booking">Book your Hunter 350 <b>→</b></a>
+      </section>
+    </main>
+    <footer class="footer">
+      <a class="brand" href="#home"
+        ><span class="brand-mark">RR</span
+        ><span
+          ><strong>RideRent</strong><small>RENT · RIDE · REPEAT</small></span
+        ></a
+      >
+      <p>Ride responsibly. Make memories.</p>
+      <span>© <span id="year"></span> RideRent · Demo website</span>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script src="script.js"></script>
   </body>
 </html>

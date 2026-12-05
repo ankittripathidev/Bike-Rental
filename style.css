@@ -1,87 +1,9 @@
-body {
-  background: url("/images/bg.jpg") center center;
-  color: azure;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 0;
-  height: 100vh;
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-.container {
-  width: 80%;
-  max-width: 650px;
-  margin: 0 auto;
-  background-color: rgb(82, 82, 112);
-  padding: 20px;
-  border-radius: 10px;
-}
-
-h1 {
-  font-size: 2em;
-  margin-bottom: 1em;
-}
-
-h2 {
-  font-size: 1.5em;
-  margin-bottom: 1em;
-}
-
-#countdown {
-  display: flex;
-  justify-content: space-around;
-  gap: 10px;
-}
-
-#countdown div {
-  text-align: center;
-  padding: 30px;
-  background: #dad7d7;
-  border-radius: 5px;
-  color: black;
-  display: flex;
-  flex-direction: column;
-}
-
-span {
-  font-size: xx-large;
-}
-
-.progress-container {
-  background: white;
-  width: 100%;
-  height: 10px;
-  border-radius: 5px;
-  margin-bottom: 1.5rem;
-  overflow: hidden;
-}
-
-#progress-bar {
-  background: #ee475a;
-  width: 0%;
-  height: 100%;
-  transition: width 1s ease-in-out;
-  border-radius: 5px;
-}
-
-/* Responsiveness */
-@media only screen and (max-width: 950px) {
-  .container {
-    width: 85%;
-  }
-
-  .container h1,
-  h2 {
-    text-align: center;
-  }
-
-  .progress-container {
-    width: 95%;
-    margin: auto;
-  }
-
-  #countdown div {
-    padding: 12px 22px;
-  }
-}
+*{box-sizing:border-box;margin:0;padding:0} :root{--bg:#090b0e;--panel:#14191f;--text:#f5f4f0;--muted:#a3a6aa;--red:#ed1727;--cream:#e9dfc9;--line:rgba(255,255,255,.13)}
+html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:radial-gradient(ellipse at 82% 15%,rgba(237,23,39,.11),transparent 30%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select{font:inherit}
+.header{height:86px;max-width:1320px;margin:auto;padding:0 34px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.06);position:relative;z-index:5}.brand{display:flex;align-items:center;gap:11px}.brand-mark{width:43px;height:43px;border:2px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);font:900 13px Montserrat;transform:skew(-8deg)}.brand strong,.brand small{display:block}.brand strong{font:800 22px Montserrat;letter-spacing:-1px}.brand small{font-size:8px;letter-spacing:2px;color:var(--muted);margin-top:4px}.nav{display:flex;gap:35px}.nav a{font-size:13px;color:#c9cacc}.nav a:hover,.nav a.active{color:white}.nav a.active:after{content:'';display:block;width:22px;height:2px;background:var(--red);margin:8px auto -10px}.account-link{border:1px solid var(--line);padding:12px 18px;border-radius:30px;font-size:12px}.account-link b{color:var(--red);margin-left:12px}.menu-toggle{display:none;background:none;color:white;border:0;font-size:24px}
+.hero{max-width:1320px;margin:auto;min-height:570px;padding:62px 34px 48px;display:grid;grid-template-columns:.88fr 1.12fr;align-items:center;gap:25px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(237,23,39,.5);border-radius:30px;padding:9px 14px;margin-bottom:23px;font-size:10px;letter-spacing:2px;color:#ff6973}.eyebrow i{width:6px;height:6px;background:var(--red);border-radius:50%;box-shadow:0 0 12px var(--red)}.pre-title{font:700 16px Montserrat;letter-spacing:5px;color:#d5d1c7}.hero h1{font:900 clamp(58px,7vw,94px)/.98 Montserrat;letter-spacing:-6px}.hero h1 span{color:var(--cream)}.hero h2{font:700 clamp(19px,2.3vw,29px) Montserrat;margin-top:13px}.hero h2 em{font-style:normal;color:var(--cream)}.description{color:#aeb1b5;line-height:1.8;font-size:14px;max-width:470px;margin:18px 0 25px}.specs{display:flex;gap:27px;flex-wrap:wrap}.specs div{border-left:2px solid var(--red);padding-left:10px}.specs b,.specs small{display:block}.specs b{font-size:11px}.specs small{font-size:10px;color:var(--muted);margin-top:4px}.actions{display:flex;align-items:center;gap:23px;margin-top:31px}.btn{border:0;display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:15px 21px;border-radius:30px;font-size:12px;font-weight:700;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px #ed172744}.primary{background:linear-gradient(110deg,#f21c2d,#c90d1b);color:white}.btn b{font-size:17px}.explore{font-size:12px;display:flex;align-items:center;gap:10px}.explore span{width:31px;height:31px;border:1px solid #73777c;border-radius:50%;display:grid;place-items:center;font-size:9px}.tagline{font-size:9px;letter-spacing:2px;color:#777d82;margin-top:38px}.hero-visual{position:relative;min-width:0}.visual-label{position:absolute;right:14px;top:-18px;z-index:2;background:var(--red);padding:10px 14px;font:800 10px Montserrat;letter-spacing:2px}.visual-label b{color:#21090b}.hero-image{height:405px;overflow:hidden;border-radius:8px 75px 8px 8px;background:#171c20;position:relative}.hero-image:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.32),transparent 45%);pointer-events:none}.hero-image img{width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:contrast(1.04) saturate(.85)}.image-caption{display:flex;justify-content:space-between;margin-top:11px;color:#85898d;font-size:9px;letter-spacing:2px}.image-caption b{color:var(--red)}
+.booking{max-width:1252px;margin:0 auto;padding:25px 29px 18px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(135deg,#191e24,#0e1115);box-shadow:0 20px 55px #0005;position:relative;z-index:2}.booking-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:19px}.kicker{font-size:9px;letter-spacing:2.2px;color:#ff6670;font-weight:700}.booking-heading h3{font:700 22px Montserrat;margin-top:6px}.booking-heading h3 span{color:var(--cream)}.booking-heading p{font-size:11px;color:var(--muted)}.booking-form{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.1fr auto;align-items:center}.field{display:flex;align-items:center;gap:11px;min-width:0;padding:7px 15px;border-right:1px solid var(--line)}.field:first-child{padding-left:0}.field-icon{font-size:22px;color:var(--red)}.field>span:last-child{display:flex;flex-direction:column;gap:5px;min-width:0}.field small{font-size:8px;letter-spacing:1.2px;color:#92979c}.field input,.field select{width:100%;min-width:0;color:#f4f4f4;background:transparent;border:0;outline:0;font-size:11px;color-scheme:dark}.field select{cursor:pointer}.field select option{background:#171c22}.submit{margin-left:16px;white-space:nowrap;padding:14px 18px}.form-message{min-height:14px;margin-top:9px;font-size:11px;color:#ff7b83}
+.features{max-width:1252px;margin:76px auto 78px;display:grid;grid-template-columns:1.08fr 1fr .9fr;gap:24px;align-items:stretch}.why-copy{padding:10px 0}.why-copy h2{font:800 clamp(25px,3vw,35px) Montserrat;letter-spacing:-1.5px;margin:12px 0 8px}.why-copy h2 span{color:var(--red)}.muted{font-size:12px;color:var(--muted)}.benefits{display:grid;grid-template-columns:1fr 1fr;gap:22px 13px;margin:30px 0 27px}.benefits div{display:grid;grid-template-columns:30px 1fr;align-items:center;column-gap:8px}.benefits i{grid-row:span 2;color:var(--red);font-size:24px;font-style:normal}.benefits b{font-size:10px}.benefits small{font-size:9px;color:var(--muted);margin-top:4px}.outline{display:inline-flex;gap:20px;align-items:center;border:1px solid var(--red);color:#ff6972;padding:10px 17px;border-radius:25px;font-size:11px}.bike-card{height:270px;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#171c20}.bike-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.bike-card:hover img{transform:scale(1.06)}.card-shade{position:absolute;inset:0;background:linear-gradient(0deg,#000d,transparent 68%)}.card-copy{position:absolute;left:22px;bottom:19px}.card-copy small{font-size:9px;letter-spacing:2px;color:#ff6972}.card-copy h3{font:700 20px Montserrat;margin:7px 0 10px}.card-copy h3 b{color:var(--cream)}.card-copy span{font-size:8px;letter-spacing:1.5px}.review{padding:23px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#171c22,#0d1014);display:flex;flex-direction:column;justify-content:space-between;min-height:270px}.quote{font:900 55px Georgia;color:var(--red);height:42px}.review p{font-size:13px;line-height:1.7;color:#e2e2e2;font-style:italic}.reviewer{display:flex;align-items:center;gap:9px;margin-top:17px}.avatar{width:36px;height:36px;border-radius:50%;background:#302b2a;border:1px solid #6c5550;display:grid;place-items:center;color:var(--cream);font-size:10px;font-weight:700}.reviewer b,.reviewer small{display:block}.reviewer b{font-size:10px}.reviewer small{font-size:9px;color:var(--muted);margin-top:3px}.reviewer strong{margin-left:auto;color:#ffb21c;font-size:11px;letter-spacing:1px}.cta{max-width:1252px;margin:0 auto 65px;padding:27px 32px;border:1px solid #ed172744;border-radius:15px;background:linear-gradient(100deg,#ed172719,#ffffff05);display:flex;align-items:center;justify-content:space-between}.cta h2{font:700 24px Montserrat;margin:7px 0}.cta p{font-size:11px;color:var(--muted)}.footer{max-width:1320px;margin:auto;padding:24px 34px 34px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:10px}.footer .brand strong{color:#fff;font-size:19px}.footer .brand-mark{width:36px;height:36px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#1c242b;border:1px solid var(--line);padding:13px 18px;border-radius:10px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:20;box-shadow:0 12px 35px #0008}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1100px){.booking,.features,.cta{margin-left:22px;margin-right:22px}.booking-form{grid-template-columns:repeat(2,1fr);gap:10px}.field{border:1px solid var(--line);border-radius:9px;padding:11px!important}.submit{margin:0}.features{grid-template-columns:1fr 1fr}.why-copy{grid-column:1/-1}.benefits{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:760px){.header{height:72px;padding:0 19px}.brand strong{font-size:19px}.menu-toggle{display:block;margin-left:auto;margin-right:14px}.nav{display:none;position:absolute;top:71px;left:0;right:0;background:#101419;padding:20px;flex-direction:column;gap:22px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.account-link{font-size:10px;padding:10px 12px}.hero{padding:42px 21px 30px;grid-template-columns:1fr;gap:34px}.hero h1{font-size:clamp(57px,14vw,83px)}.hero-image{height:290px}.description{font-size:13px}.tagline{margin-top:26px}.booking{margin:0 15px;padding:21px 16px}.booking-heading{display:block}.booking-heading p{margin-top:8px}.booking-form{grid-template-columns:1fr 1fr;gap:9px}.field{gap:8px;padding:10px!important}.field-icon{font-size:18px}.field small{font-size:7px}.field input,.field select{font-size:10px}.submit{grid-column:1/-1}.features{margin:52px 15px;grid-template-columns:1fr;gap:16px}.why-copy{grid-column:auto}.benefits{grid-template-columns:1fr 1fr;gap:18px}.bike-card{height:245px}.review{min-height:220px}.cta{margin:0 15px 45px;padding:22px;display:block}.cta .btn{margin-top:18px}.footer{padding:22px 19px;gap:16px;flex-wrap:wrap}.footer p{order:3;width:100%}}
+@media(max-width:420px){.account-link{font-size:0;padding:10px}.account-link b{font-size:13px;margin:0}.actions{gap:14px;flex-wrap:wrap}.btn{padding:14px 16px}.specs{gap:14px}.booking-form{grid-template-columns:1fr}.submit{grid-column:auto}.field{min-height:55px}.booking-heading h3{font-size:19px}}
